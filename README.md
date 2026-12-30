@@ -24,7 +24,7 @@ python study_tracker.py
 ## Example
 
 ```
-===== Study Tracker =====
+ Study Tracker 
 1. Add study session
 2. Today's total
 3. Summary by subject
@@ -34,9 +34,9 @@ Choose (1-5): 3
 
 Study summary (each block = 10 minutes)
 ----------------------------------------
-Algorithms          █████████ 90 min
-Calculus            ██████ 60 min
-English             ███ 30 min
+Algorithms              █████████ 90 min
+Calculus                ██████ 60 min
+English                 ███ 30 min
 ```
 
 ## How It Works
@@ -49,8 +49,8 @@ Each study session is stored as a small record:
 
 All records are saved in `study_log.json` in the same folder as the program. The streak is calculated by counting backwards from today until it finds a day without any study session.
 
-## What I Practiced
 
+## What I Practiced
 - Reading and writing files with `json`
 - Working with dates using `datetime`
 - Lists, dictionaries and sets
@@ -58,7 +58,6 @@ All records are saved in `study_log.json` in the same folder as the program. The
 - Input validation with `try / except`
 
 ## Future Ideas
-
 - Set a daily study goal and show progress
 - Weekly report
 - Export the data to CSV
@@ -66,7 +65,7 @@ All records are saved in `study_log.json` in the same folder as the program. The
 
 ## Author
 
-**Darya Karde** — Computer Engineering student
+**Darya Kordeh** — Computer Engineering student
 
 ## License
 

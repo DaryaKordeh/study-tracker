@@ -34,9 +34,9 @@ Choose (1-5): 3
 
 Study summary (each block = 10 minutes)
 ----------------------------------------
-Algorithms              █████████ 90 min
-Calculus                ██████ 60 min
-English                 ███ 30 min
+Algorithms             90 min
+Calculus              60 min
+English                30 min
 ```
 
 ## How It Works
